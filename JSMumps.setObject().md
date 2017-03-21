@@ -1,5 +1,3 @@
-### JSMumps.setObject()
-
 Stores an ECMAScript object in a MUMPS global.
 
 ```javascript
