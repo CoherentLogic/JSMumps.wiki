@@ -1,5 +1,3 @@
-### JSMumps.getObject()
-
 Retrieves a MUMPS subtree and its children as an ECMAScript object.
 
 ```javascript
