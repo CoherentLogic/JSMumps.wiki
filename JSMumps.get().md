@@ -1,7 +1,7 @@
 Retrieves a scalar value from a MUMPS global node.
 
 ```javascript
-    jsm.setObject(global, subscripts, callback);
+    jsm.get(global, subscripts, callback);
 ```
 
 #### Arguments
