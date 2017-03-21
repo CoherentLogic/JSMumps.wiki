@@ -14,7 +14,7 @@ The MUMPS global name to be locked.
 
 An ECMAScript array indicating the subscript level at which to lock `global`. 
 
-* `timeout'
+* `timeout`
 
 The duration in seconds that JSMumps should wait attempting to acquire the lock. If the lock cannot be acquired within this time, the `err` argument to `callback` will be set.
 
