@@ -1,5 +1,3 @@
-### JSMumps.JSMumps()
-
 Instantiates the JSMumps API.
 
 ```javascript
